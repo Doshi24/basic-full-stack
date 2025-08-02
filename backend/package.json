@@ -1,0 +1,24 @@
+{
+  "name": "backend",
+  "version": "1.0.0",
+  "description": "basic ",
+  "main": "index.js",
+  "type": "module",
+  "scripts": {
+    "start": "nodemon node index.js"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Doshi24/basic-full-stack.git"
+  },
+  "author": "monil",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/Doshi24/basic-full-stack/issues"
+  },
+  "homepage": "https://github.com/Doshi24/basic-full-stack#readme",
+  "dependencies": {
+    "express": "^5.1.0",
+    "nodemon": "^3.1.10"
+  }
+}
